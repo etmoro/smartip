@@ -1,8 +1,10 @@
 #EXTM3U url-tvg="http://epg.cdntv.online/full.xml.gz"
 
-#EXTINF:0 tvg-id="29" tvg-logo="http://epg.cdntv.online/img/29.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Федеральные",Первый канал HD - 4:44 01.12.2026
+#EXTINF:0 tvg-id="29" tvg-logo="http://epg.cdntv.online/img/29.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Федеральные",Первый канал HD - 4:44 03.12.2026
 #EXTGRP:Федеральные
 http://cdntv.online/low/iebm2vwyraj7/29.mpeg
+
+
 
 #EXTINF:0 tvg-id="1" tvg-logo="http://epg.cdntv.online/img/1.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Федеральные",Первый канал
 #EXTGRP:Федеральные
@@ -13,6 +15,9 @@ http://cdntv.online/low/iebm2vwyraj7/33.mpeg
 #EXTINF:0 tvg-id="2" tvg-logo="http://epg.cdntv.online/img/2.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Федеральные",Россия 1
 #EXTGRP:Федеральные
 http://cdntv.online/low/iebm2vwyraj7/2.mpeg
+#EXTINF:-1 group-title="Федеральные" tvg-id="rossia1",Россия 1 (Ярославль)
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
 #EXTINF:0 tvg-id="3" tvg-logo="http://epg.cdntv.online/img/3.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Федеральные",Матч! ТВ
 #EXTGRP:Федеральные
 http://cdntv.online/low/iebm2vwyraj7/3.mpeg
@@ -31,6 +36,9 @@ http://cdntv.online/low/iebm2vwyraj7/6.mpeg
 #EXTINF:0 tvg-id="7" tvg-logo="http://epg.cdntv.online/img/7.png" catchup="shift" catchup-days="3" timeshift="3" group-title="Федеральные",Россия 24
 #EXTGRP:Федеральные
 http://cdntv.online/low/iebm2vwyraj7/7.mpeg
+#EXTINF:-1 group-title="Федеральные" tvg-id="rossia-24",Россия 24 (Ярославль)
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
 #EXTINF:0 tvg-id="552" tvg-logo="http://epg.cdntv.online/img/552.png" group-title="Федеральные",ГТ-Ярославль
 #EXTGRP:Федеральные
 http://cdntv.online/low/iebm2vwyraj7/552.mpeg
@@ -116,9 +124,6 @@ http://cdntv.online/low/iebm2vwyraj7/21.mpeg
 
 
 
-#EXTINF:-1 tvg-logo="https://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" tvg-id="no_epg_cinema" group-title="Видеосалон",Видеокассета HD VHS
-#EXTVLCOPT:http-user-agent=SmartTV
-https://lbgo.bozztv.com/ssh101/ssh101/livebest90e/chunks.m3u8?lb_backend_hint=7
 
 #EXTINF:-1 tvg-logo="https://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" tvg-id="no_epg_cinema" group-title="Видеосалон",Видеокассета VHS
 #EXTVLCOPT:http-user-agent=SmartTV
@@ -220,9 +225,7 @@ http://cdntv.online/low/iebm2vwyraj7/2325.mpeg
 #EXTINF:-1 group-title="Федеральные" tvg-id="pervy",Первый (Ярославль)
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R03_1TV/variant.m3u8
-#EXTINF:-1 group-title="Федеральные" tvg-id="rossia1",Россия 1 (Ярославль)
-#EXTVLCOPT:http-user-agent=HlsWinkPlayer
-https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA1/variant.m3u8
+
 #EXTINF:-1 group-title="Федеральные" tvg-id="match-tv",Матч ТВ (Ярославль)
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R04_ROSSIA2/variant.m3u8
@@ -235,9 +238,7 @@ https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_5TV/variant.m3u8
 #EXTINF:-1 group-title="Федеральные" tvg-id="kultura",Россия К (Ярославль)
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK/variant.m3u8
-#EXTINF:-1 group-title="Федеральные" tvg-id="rossia-24",Россия 24 (Ярославль)
-#EXTVLCOPT:http-user-agent=HlsWinkPlayer
-https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_ROSSIA24/variant.m3u8
+
 #EXTINF:-1 group-title="Федеральные" tvg-id="karusel",Карусель (Ярославль)
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
 https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL/variant.m3u8
